@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container-small">
+                <svg class="logo-small" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="100" height="100" rx="20" fill="url(#paint0_linear)"/>
+                    <path d="M50 25L75 40V70L50 85L25 70V40L50 25Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M50 45L65 55V65L50 75L35 65V55L50 45Z" fill="white"/>
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="0" y1="0" x2="100" x2="100" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#4F46E5"/>
+                            <stop offset="1" stop-color="#EC4899"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h2>HR Portal</h2>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">New Request</a>
+                <a href="#" class="nav-item">Request massages</a>
+                <a href="#" class="nav-item">My request’s</a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="#" id="logout-btn" class="nav-item logout">Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header glass-panel">
+                <div class="user-info">
+                    <h1 id="welcome-name">Welcome, User</h1>
+                    <p id="user-job-title" class="job-title">Job Title</p>
+                </div>
+            </header>
+            
+            <div class="content-area glass-panel">
+                <h2>Overview</h2>
+                <p>Select an option from the sidebar to begin managing your requests.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="components.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

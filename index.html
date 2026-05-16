@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Modern App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo-container">
+                <svg class="logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="100" height="100" rx="20" fill="url(#paint0_linear)"/>
+                    <path d="M50 25L75 40V70L50 85L25 70V40L50 25Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M50 45L65 55V65L50 75L35 65V55L50 45Z" fill="white"/>
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="0" y1="0" x2="100" x2="100" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#4F46E5"/>
+                            <stop offset="1" stop-color="#EC4899"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            
+            <div id="login-section">
+                <h1 class="welcome-text">Login</h1>
+                <p class="subtitle">Please enter your credentials to access your account.</p>
+                
+                <form id="login-form">
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter your username" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="login-jobtitle">Job Title</label>
+                        <input type="text" id="login-jobtitle" placeholder="e.g. Software Engineer" required>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forget password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                
+                <div class="register-link">
+                    Don't have an account? <a href="#" id="show-register">Sign up</a>
+                </div>
+            </div>
+
+            <div id="register-section" style="display: none;">
+                <h1 class="welcome-text">Create Account</h1>
+                <p class="subtitle">Join our team today.</p>
+                
+                <form id="register-form">
+                    <div class="input-group">
+                        <label for="reg-fullname">Name:</label>
+                        <input type="text" id="reg-fullname" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="reg-email">Email:</label>
+                        <input type="email" id="reg-email" placeholder="email@example.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="reg-jobtitle">Job title</label>
+                        <input type="text" id="reg-jobtitle" placeholder="e.g. Software Engineer" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="reg-confirm-password">Confirm password</label>
+                        <input type="password" id="reg-confirm-password" placeholder="••••••••" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Sign up</button>
+                </form>
+                
+                <div class="register-link">
+                    Already have an account? <a href="#" id="show-login">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
